@@ -1,0 +1,15 @@
+body{margin:0}.r div,.r button{position:absolute;box-sizing:border-box}
+.bar{background:repeating-linear-gradient(0deg,#ffffff07 0 1px,#0000 1px 3px),linear-gradient(#3a404a,#20242b);border-bottom:1px solid #07080a;box-shadow:0 1px #474e5a}
+.panel{background:linear-gradient(#171a20,#111317);border:1px solid #07080a;border-radius:8px;box-shadow:inset 0 2px 8px #000a,0 1px #4a515d}
+.b{font:600 13px Barlow,sans-serif;color:#c9ced6;background:linear-gradient(#343a44,#1d2026);border:1px solid #08090b;border-radius:5px;box-shadow:inset 0 1px #ffffff1c,0 2px 3px #0007;display:flex;align-items:center;justify-content:center;padding:0;letter-spacing:1px}
+.b.on{color:#ffc861;border-color:#9a6a1c;box-shadow:inset 0 0 10px #ffae2b33,0 0 9px #ffae2b44}
+.led{background:repeating-linear-gradient(#0000 0 4px,#090a0d 4px 6px),linear-gradient(#ff3b30 0 7%,#ff9a2e 18%,#e8a93a 45%,#9b6a1d)}
+.gr{background:repeating-linear-gradient(#0000 0 7px,#08090b 7px 10px),linear-gradient(#ffc44d,#ff8a1f 45%,#ff3b30 70%)}
+.red{border-radius:50%;background:radial-gradient(circle,#ffd0c8,#ff3b30 45%,#8c0f0a);box-shadow:0 0 14px #ff3b30}
+.amb{border-radius:50%;background:#ffc861;box-shadow:0 0 9px #ffae2b}
+.ticks{border-radius:50%;background:repeating-conic-gradient(from 224deg,#8a929e 0 1.5deg,#0000 1.5deg 27deg);-webkit-mask:radial-gradient(circle,#0000 62px,#000 63px);clip-path:polygon(0 0,100% 0,100% 100%,50% 50%,0 100%)}
+.arc{border-radius:50%;-webkit-mask:radial-gradient(circle,#0000 52px,#000 53px)}
+.knurl{border-radius:50%;background:repeating-conic-gradient(#565d69 0 3deg,#171a1f 3deg 6deg);box-shadow:0 10px 18px #000c,0 0 0 2px #07080a}
+.cap{border-radius:50%;background:conic-gradient(#3b414b,#7a828f,#2a2e36,#525966,#262a31,#6b7380,#3b414b);border:2px solid #15171b;box-shadow:inset 0 2px 2px #ffffff55,inset 0 -5px 9px #0009}
+.read{font:600 14px/24px Barlow,sans-serif;text-align:center;color:#ffc861;background:#08090b;border:1px solid #333944;border-radius:4px}
+body{background:#14161a;color:#d5d9df;font-family:Barlow,sans-serif}nav{display:flex;gap:14px;flex-wrap:wrap;padding:12px;align-items:center}canvas{display:block}
